@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "69429be2b4c1a223c4d984fa_098639e8-7aeb-4074-9865-e87aa280a156",
+  "id": "Portal Sign In_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "Portal Sign In",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}
